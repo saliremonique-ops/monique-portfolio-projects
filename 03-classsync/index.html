@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ClassSync weekly class schedule and daily class monitor">
+<title>ClassSync — Class Schedule Monitor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar">
+  <a class="brand" href="#"><span class="brand-icon">C</span><span>class<span class="brand-accent">sync</span><small>STUDENT SCHEDULE HUB</small></span></a>
+  <div class="side-label">WORKSPACE</div>
+  <a class="side-link active" href="#overview"><span>▦</span> Overview</a>
+  <a class="side-link" href="#timetable"><span>▤</span> Weekly timetable</a>
+  <div class="sidebar-bottom"><div class="profile"><div class="avatar">MS</div><div><b>Student View</b><small>BS Information Technology</small></div></div><div class="side-foot">CAVITE STATE UNIVERSITY<br>BACOOR CITY CAMPUS</div></div>
+</aside>
+<main class="main">
+<header class="topbar"><div><span class="crumb">WORKSPACE /</span> <b>Schedule overview</b></div><div class="top-right"><span class="live-pill"><i></i> LIVE CLOCK</span><span id="clock">--:--:--</span></div></header>
+<section id="overview" class="welcome">
+ <div><p class="eyebrow">YOUR ACADEMIC WEEK</p><h1>Stay on top of<br><em>every class.</em></h1><p class="welcome-text">Your weekly class schedule, organized in one simple place.</p></div>
+ <div class="week-art"><div class="art-circle"></div><div class="art-card"><span>THIS WEEK</span><strong>01—06</strong><small>MONDAY TO SATURDAY</small><div class="art-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="art-star">✳</span></div>
+</section>
+<section class="stats" aria-label="Schedule summary">
+ <article class="stat-card"><div class="stat-icon green">▦</div><div><span>WEEKLY SUBJECTS</span><strong id="subject-count">5</strong><small>Unique subjects</small></div></article>
+ <article class="stat-card"><div class="stat-icon purple">◷</div><div><span>SCHEDULED SESSIONS</span><strong id="session-count">15</strong><small>Across the week</small></div></article>
+ <article class="stat-card"><div class="stat-icon yellow">☀</div><div><span>TODAY'S CLASSES</span><strong id="today-count">—</strong><small id="today-label">Checking today</small></div></article>
+</section>
+<section class="today-panel">
+ <div class="today-heading"><div><p class="eyebrow">DAILY MONITOR</p><h2>Today's classes</h2></div><span id="today-date" class="date-chip"></span></div>
+ <div id="today-list" class="today-list"></div>
+</section>
+<section id="timetable" class="schedule-section">
+ <div class="section-head"><div><p class="eyebrow">YOUR CLASS MAP</p><h2>Weekly timetable</h2><p>Choose a day to view its classes and room details.</p></div><div class="legend"><span><i class="legend-dot blue"></i> Lecture</span><span><i class="legend-dot green"></i> Lab / scheduled block</span></div></div>
+ <div class="day-tabs" id="day-tabs" role="tablist" aria-label="Choose a day"></div>
+ <div class="day-summary" id="day-summary"></div>
+ <div class="table-wrap"><div class="timetable" id="timetable-grid"></div></div>
+ <p class="source-note">Schedule details are transcribed from the class timetable image provided. Blank room fields are shown as “Not specified.”</p>
+</section>
+<footer><span>ClassSync <b>·</b> Student schedule monitor</span><span>Built with HTML, CSS & JavaScript</span></footer>
+</main>
+</div>
+<script src="script.js"></script>
+</body></html>

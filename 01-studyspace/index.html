@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="StudySpace student task planner"><title>StudySpace | Student Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#">✦ StudySpace</a><span class="tag">A little more organized, every day.</span></header>
+  <main class="wrap">
+    <section class="intro"><div><p class="eyebrow">YOUR STUDENT WORKSPACE</p><h1>Make room for<br><em>your next win.</em></h1><p class="sub">Keep track of assignments, deadlines, and the small steps that move you forward.</p></div><div class="date-card"><span>YOUR FOCUS TODAY</span><strong id="today"></strong><small>One task at a time.</small></div></section>
+    <section class="panel">
+      <div class="panel-head"><div><p class="eyebrow">TASK MANAGER</p><h2>My study list</h2></div><span class="count" id="count">0 tasks</span></div>
+      <form id="task-form" class="task-form"><input id="task-input" maxlength="90" placeholder="What do you need to work on?" aria-label="New task" required><select id="priority" aria-label="Task priority"><option value="Normal">Normal</option><option value="High">High priority</option><option value="Low">Low priority</option></select><button type="submit">Add task +</button></form>
+      <nav class="filters" aria-label="Filter tasks"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="active">To do</button><button class="filter" data-filter="done">Completed</button></nav>
+      <ul id="task-list" class="task-list"></ul><p id="empty" class="empty">Your list is clear. Add your first task above ✨</p>
+      <div class="progress"><div><span>YOUR PROGRESS</span><strong id="progress-label">0% completed</strong></div><div class="track"><span id="progress-bar"></span></div></div>
+    </section>
+    <p class="foot">STUDYSPACE · A SIMPLE FRONT-END PROJECT</p>
+  </main><script src="script.js"></script>
+</body></html>
